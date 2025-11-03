@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us — City-Mood</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Cormorant+Garamond:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <button class="menu-btn" id="menuBtn" aria-label="Open menu">
+    <span class="menu-btn__text">MENU</span>
+    <span class="menu-btn__icon">
+      <span></span>
+      <span></span>
+      <span></span>
+    </span>
+  </button>
+
+  <div class="page">
+    <div class="page__bg"></div>
+    
+    <header class="page__header">
+      <a href="index.html" class="page__back">← Back</a>
+      <div class="page__badge">01</div>
+    </header>
+
+    <main class="page__content">
+      <div class="hero-section">
+        <h1 class="hero-section__title serif-font">
+          <span class="gradient-text">About Us</span>
+        </h1>
+        <p class="hero-section__subtitle">
+          We're building the future of experiential technology, one revolutionary product at a time.
+        </p>
+      </div>
+
+      <div class="content-section">
+        <div class="content-block">
+          <h2 class="serif-font">Our Mission</h2>
+          <p>
+            Lexa Collective exists to bridge the gap between cutting-edge technology and 
+            extraordinary user experiences. We believe that technology should feel magical, 
+            intuitive, and transformative.
+          </p>
+        </div>
+
+        <div class="content-block">
+          <h2 class="serif-font">What We Do</h2>
+          <p>
+            From AI platforms to hospitality solutions, we design and build products that 
+            redefine industries. Our portfolio spans voice intelligence, computer vision, 
+            autonomous systems, and immersive experiences.
+          </p>
+        </div>
+
+        <div class="content-block">
+          <h2 class="serif-font">Our Values</h2>
+          <div class="values-grid">
+            <div class="value-item">
+              <h3>Innovation First</h3>
+              <p>We push boundaries and challenge conventions.</p>
+            </div>
+            <div class="value-item">
+              <h3>User-Centric</h3>
+              <p>Every decision prioritizes the end-user experience.</p>
+            </div>
+            <div class="value-item">
+              <h3>Excellence</h3>
+              <p>We ship products that exceed expectations.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+        <div class="cta-section">
+        <h2 class="serif-font">Want to join our mission?</h2>
+        <a href="careers.html" class="btn btn--primary">View Careers</a>
+      </div>
+    </main>
+  </div>
+
+  <aside class="menu" id="menu" aria-hidden="true">
+    <div class="menu__backdrop"></div>
+    <nav class="menu__panel">
+      <div class="menu__header">
+        <div class="menu__logo">City-Mood</div>
+        <button class="menu__close" id="menuClose" aria-label="Close menu">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+      <ul class="menu__links">
+        <li><a href="about.html"><span class="menu__number">01</span><span class="menu__label">About Us</span></a></li>
+        <li><a href="careers.html"><span class="menu__number">02</span><span class="menu__label">Careers</span></a></li>
+        <li><a href="investing.html"><span class="menu__number">03</span><span class="menu__label">Investing</span></a></li>
+        <li><a href="contact.html"><span class="menu__number">04</span><span class="menu__label">Contact</span></a></li>
+        <li><a href="portfolio.html"><span class="menu__number">05</span><span class="menu__label">Portfolio</span></a></li>
+      </ul>
+      <div class="menu__footer">
+        <p>Let's build something extraordinary together.</p>
+      </div>
+    </nav>
+  </aside>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
+

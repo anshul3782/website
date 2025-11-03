@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>City-Mood</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Cormorant+Garamond:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Menu Button -->
+  <button class="menu-btn" id="menuBtn" aria-label="Open menu">
+    <span class="menu-btn__text">MENU</span>
+    <span class="menu-btn__icon">
+      <span></span>
+      <span></span>
+      <span></span>
+    </span>
+  </button>
+
+  <!-- Stage with 3D Cards -->
+  <div class="stage">
+    <div class="stage__bg"></div>
+    <div class="stage__jellyfish"></div>
+    
+    <!-- Floating Cards -->
+    <div class="cards-container">
+      <a href="checkin.html" class="card card--checkin">
+        <div class="card__content">
+          <h2 class="card__title">CheckIn</h2>
+          <p class="card__subtitle">Hospitality Revolution</p>
+        </div>
+        <div class="card__glow"></div>
+      </a>
+      
+      <a href="lexa.html" class="card card--lexa">
+        <div class="card__content">
+          <h2 class="card__title">Lexa</h2>
+          <p class="card__subtitle">AI Platform</p>
+        </div>
+        <div class="card__glow"></div>
+      </a>
+    </div>
+    
+    <!-- Premium Tagline -->
+    <div class="stage__tagline">
+      <p class="tagline__text">City-Mood</p>
+      <p class="tagline__text tagline__text--accent">expressing what matters</p>
+    </div>
+  </div>
+
+  <!-- Menu Overlay -->
+  <aside class="menu" id="menu" aria-hidden="true">
+    <div class="menu__backdrop"></div>
+    <nav class="menu__panel">
+      <div class="menu__header">
+        <div class="menu__logo">City-Mood</div>
+        <button class="menu__close" id="menuClose" aria-label="Close menu">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+      <ul class="menu__links">
+        <li><a href="about.html"><span class="menu__number">01</span><span class="menu__label">About Us</span></a></li>
+        <li><a href="careers.html"><span class="menu__number">02</span><span class="menu__label">Careers</span></a></li>
+        <li><a href="investing.html"><span class="menu__number">03</span><span class="menu__label">Investing</span></a></li>
+        <li><a href="contact.html"><span class="menu__number">04</span><span class="menu__label">Contact</span></a></li>
+        <li><a href="portfolio.html"><span class="menu__number">05</span><span class="menu__label">Portfolio</span></a></li>
+      </ul>
+      <div class="menu__footer">
+        <p>Let's build something extraordinary together.</p>
+      </div>
+    </nav>
+  </aside>
+
+  <script src="app.js"></script>
+</body>
+</html>

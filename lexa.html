@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lexa — Lexa Collective</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <button class="menu-btn" id="menuBtn" aria-label="Open menu">
+    <span class="menu-btn__text">MENU</span>
+    <span class="menu-btn__icon">
+      <span></span>
+      <span></span>
+      <span></span>
+    </span>
+  </button>
+
+  <div class="page">
+    <div class="page__bg"></div>
+    
+    <header class="page__header">
+      <a href="index.html" class="page__back">← Back</a>
+      <div class="page__badge">02</div>
+    </header>
+
+    <main class="page__content">
+      <div class="hero-section">
+        <h1 class="hero-section__title">
+          <span class="gradient-text">Lexa</span>
+          <span>AI Platform</span>
+        </h1>
+        <p class="hero-section__subtitle">
+          Unified intelligence layer orchestrating voice, vision, and knowledge signals. 
+          Building the next generation of ambient AI experiences.
+        </p>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-card__icon">🎤</div>
+          <h3>Voice Intelligence</h3>
+          <p>Natural language processing that understands context and intent, powering conversational interfaces.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-card__icon">👁️</div>
+          <h3>Computer Vision</h3>
+          <p>Advanced visual recognition for real-time analysis and decision-making in complex environments.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-card__icon">🧠</div>
+          <h3>Knowledge Graph</h3>
+          <p>Interconnected data structures that enable AI to reason and make intelligent connections.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-card__icon">⚡</div>
+          <h3>Real-Time Processing</h3>
+          <p>Sub-100ms latency for instant responses, enabling seamless user experiences.</p>
+        </div>
+      </div>
+
+      <div class="cta-section">
+        <h2>Ready to integrate AI into your platform?</h2>
+        <a href="contact.html" class="btn btn--primary">Start Building</a>
+      </div>
+    </main>
+  </div>
+
+  <aside class="menu" id="menu" aria-hidden="true">
+    <div class="menu__backdrop"></div>
+    <nav class="menu__panel">
+      <div class="menu__header">
+        <div class="menu__logo">Lexa</div>
+        <button class="menu__close" id="menuClose" aria-label="Close menu">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+      <ul class="menu__links">
+        <li><a href="about.html"><span class="menu__number">01</span><span class="menu__label">About Us</span></a></li>
+        <li><a href="careers.html"><span class="menu__number">02</span><span class="menu__label">Careers</span></a></li>
+        <li><a href="investing.html"><span class="menu__number">03</span><span class="menu__label">Investing</span></a></li>
+        <li><a href="contact.html"><span class="menu__number">04</span><span class="menu__label">Contact</span></a></li>
+        <li><a href="portfolio.html"><span class="menu__number">05</span><span class="menu__label">Portfolio</span></a></li>
+      </ul>
+      <div class="menu__footer">
+        <p>Let's build something extraordinary together.</p>
+      </div>
+    </nav>
+  </aside>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
+

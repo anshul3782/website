@@ -1,0 +1,29 @@
+name: Deploy to GoDaddy
+
+on:
+  push:
+    branches:
+      - main  # Change to 'master' if that's your default branch
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v3
+    
+    - name: Deploy to GoDaddy via FTP
+      uses: SamKirkland/FTP-Deploy-Action@v4.3.4
+      with:
+        server: ${{ secrets.GODADDY_FTP_SERVER }}
+        username: ${{ secrets.GODADDY_FTP_USERNAME }}
+        password: ${{ secrets.GODADDY_FTP_PASSWORD }}
+        server-dir: /public_html/
+        exclude: |
+          **/.git*
+          **/.git*/**
+          **/node_modules/**
+          README.md
+          DEPLOYMENT.md
+

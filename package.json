@@ -1,0 +1,13 @@
+{
+  "name": "city-mood-deploy",
+  "version": "1.0.0",
+  "description": "Automated deployment script for City-Mood website",
+  "main": "deploy.js",
+  "scripts": {
+    "deploy": "node deploy.js"
+  },
+  "dependencies": {
+    "basic-ftp": "^5.0.3"
+  }
+}
+
